@@ -46,11 +46,19 @@ cd examples/workshop-tdd && npm test   # sandbox tests (node:test, local only)
 
 Project convention (overrides the skills' `.scratch/` default): specs live in `.agents/specs/<feature-slug>/spec.md`, and tickets for a feature go in `.agents/specs/<feature-slug>/issues/NN-<slug>.md`. Each spec carries a `Status:` line near the top. The first one is `.agents/specs/taller-don-ramiro-mvp/spec.md`.
 
-## Setup has not been run
+## Agent skills
 
-`setup-matt-pocock-skills` has never been executed: there is no `docs/agents/` (issue tracker, triage labels, domain layout), no `GLOSSARY.md`, and no `docs/adr/`. The engineering flows (`grill-with-docs`, `to-spec`, `to-tickets`, `triage`, `wayfinder`) expect those files. Run the setup skill before creating them ad hoc.
+### Issue tracker
 
-The repo has a local git repository (`main`) and a public remote at `https://github.com/samir1604/web-mecanico`. The setup skill's GitHub/GitLab tracker option needs the `gh` CLI authenticated (`gh` lives at `%LOCALAPPDATA%\gh-cli\bin\gh.exe`, not always on PATH); until it is used, the local-markdown tracker works and stores issues under `.scratch/<feature>/issues/`.
+Issues and specs live as GitHub Issues in `samir1604/web-mecanico` via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout (`GLOSSARY.md` and `docs/adr/` at the repo root). See `docs/agents/domain.md`.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
